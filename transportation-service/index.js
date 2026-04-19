@@ -30,8 +30,8 @@ const swaggerOptions = {
         Vehicle: {
           type: 'object',
           properties: {
-            _id: { type: 'string' },
-            vehicleId: { type: 'string' },
+            _id: { type: 'string', example: 'T0200' },
+            vehicleId: { type: 'string', example: 'V-200' },
             type: { type: 'string', enum: ['Sedan', 'Van', 'Bus', 'Limousine', 'SUV'] },
             plateNumber: { type: 'string' },
             capacity: { type: 'number' },
